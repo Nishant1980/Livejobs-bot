@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv_clean/
+
+# SQLite database file
+livejobsbot.db
+
+# Environment variable files
+.env
+Jessica.env
+
+# VS Code workspace settings
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE/project specific
+.idea/
+*.sublime-project
+*.sublime-workspace
